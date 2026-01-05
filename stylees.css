@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+}
+
+.hero {
+    height: 100dvh;
+    width: auto;
+    background-image: linear-gradient(135deg, rgba(101, 255, 204, 0.171), rgba(132, 235, 129, 0.322)), url(./pexels-leorossatti-2598663\ \(1\).jpg);
+    background-position-x: 50%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    padding: 15px 15px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+    padding: 15px;
+}
+
+h1 span {
+    color: #e7eb26e7;
+}
+
+p {
+    font-size: 20px 25px;
+}
+
+.btn {
+    background-color: #42ee2bc2;
+    color: #fff;
+    font-size: 18px;
+    padding: 13px 28px;
+    border-radius: 50px;
+    border-width: 0px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-2 {
+    background-color: transparent;
+    font-size: 18px ;
+    padding: 12px 30px;
+    border-radius: 50px;
+    border-width: 0px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.section-destinos,
+.section-join-1 {
+    width: auto;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 25px 35px;
+}
+
+h2 {
+    font-size: 25px;
+    padding: 15px;
+}
+
+p {
+    font-size: 15px 10px;
+    padding: 5px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+.container-card-2 {
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 28px;
+    gap: 28px;
+}
+
+.card-1 {
+    width: 100%;
+    max-width: 328px;;
+    height: auto;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid #e8dcd1;
+    box-shadow: 0 3px 10px 5px #17362b1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.card-p-1 {
+    height: auto;
+    width: 150px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+}
+
+.card-imagen-1 {
+    width: 250px ;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    font-size: 20px;
+    border-radius: 10%;
+    color: #fff;
+    padding: 10px;
+    gap: 5px;
+    background-size: cover;
+}
+
+.card-1 p {
+    font-size: 15px;
+}
+
+.section-join-1 {
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 15px;
+    background-color: #17c967;
+    color: #fff;
+}
+
+.section-join-1 .card-7{
+    height: auto;
+}
+
+.section-join-1 h2 {
+    font-size: 25px;
+    padding: 20px;
+}
+
+.section-join-1 .card-7 {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.card-7 {
+    width: 100%;
+    height: auto;
+    padding: 55px;
+    border: 1px solid #dfd8d1;
+    border-radius: 60px;
+    box-shadow: 5px 4px 20px 1px #17362b1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.section-loul {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+    background-color: #17c967;
+    width: 100%;
+    padding: 32px 15px 64px 15px;
+}
+
+.btn-4 {
+    border-radius: 80%;
+    background-color: #e7eb26e7;
+    padding: 30px;
+    gap: 20px;
+    color: #fff;
+    font-size: 18px;
+    padding: 13px 28px;
+    border-radius: 50px;
+    border-width: 0px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+@media(width >= 768px) {
+    h1 {
+        font-size: 60px;
+    }
+
+    h2 {
+        font-size: 50px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .container-card-2 {
+        flex-direction: row;
+        gap: 32px;
+    }
+
+}
+
+@media (width >= 1024px) {
+    .container-card-2 .card-p-1 {
+        min-height: 84px;
+    }
+}
+
+@media (width >= 1340px) {
+    h1 {
+        font-size: 65px;
+    }
+
+    h2 {
+        font-size: 50px;
+    }
+
+    .hero p {
+        font-size: 25px;
+    }
+
+    .container-card-2 .card-p-1 {
+        max-width: 360px;
+    }
+
+    .container-card-3 {
+        justify-content: space-between;
+        display: flex;
+        gap: 5px;
+    }
+    
+}
